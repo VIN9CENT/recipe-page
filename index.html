@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif:wght@400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Recipe page</title>
+  </head>
+  <body class="page">
+    <main class="recipe">
+      <article class="recipe__card">
+        <img
+          src="./assets/images/image-omelette.jpeg"
+          alt="Simple omelette with herbs"
+          class="recipe__image"
+        />
+
+        <div class="recipe__content">
+          <header class="recipe__header">
+            <h1 class="recipe__title">Simple Omelette Recipe</h1>
+            <p class="recipe__description">
+              An easy and quick dish, perfect for any meal. This classic
+              omelette combines beaten eggs cooked to perfection, optionally
+              filled with your choice of cheese, vegetables, or meats.
+            </p>
+          </header>
+
+          <section class="recipe__prep-time prep-time">
+            <h2 class="prep-time__title">Preparation time</h2>
+            <ul class="prep-time__list">
+              <li class="prep-time__item">
+                <span class="prep-time__label">Total:</span> Approximately 10
+                minutes
+              </li>
+              <li class="prep-time__item">
+                <span class="prep-time__label">Preparation:</span> 5 minutes
+              </li>
+              <li class="prep-time__item">
+                <span class="prep-time__label">Cooking:</span> 5 minutes
+              </li>
+            </ul>
+          </section>
+
+          <section class="recipe__section">
+            <h2 class="recipe__section-title">Ingredients</h2>
+            <ul class="recipe__list">
+              <li class="recipe__list-item">2-3 large eggs</li>
+              <li class="recipe__list-item">Salt, to taste</li>
+              <li class="recipe__list-item">Pepper, to taste</li>
+              <li class="recipe__list-item">1 tablespoon of butter or oil</li>
+              <li class="recipe__list-item">
+                Optional fillings: cheese, diced vegetables, cooked meats, herbs
+              </li>
+            </ul>
+          </section>
+
+          <section class="recipe__section">
+            <h2 class="recipe__section-title">Instructions</h2>
+            <ol class="recipe__ordered-list">
+              <li class="recipe__ordered-item">
+                <span class="recipe__step-title">Beat the eggs:</span> In a
+                bowl, beat the eggs with a pinch of salt and pepper until they
+                are well mixed. You can add a tablespoon of water or milk for a
+                fluffier texture.
+              </li>
+              <li class="recipe__ordered-item">
+                <span class="recipe__step-title">Heat the pan:</span> Place a
+                non-stick frying pan over medium heat and add butter or oil.
+              </li>
+              <li class="recipe__ordered-item">
+                <span class="recipe__step-title">Cook the omelette:</span> Once
+                the butter is melted and bubbling, pour in the eggs. Tilt the
+                pan to ensure the eggs evenly coat the surface.
+              </li>
+              <li class="recipe__ordered-item">
+                <span class="recipe__step-title">Add fillings (optional):</span>
+                When the eggs begin to set at the edges but are still slightly
+                runny in the middle, sprinkle your chosen fillings over one half
+                of the omelette.
+              </li>
+              <li class="recipe__ordered-item">
+                <span class="recipe__step-title">Fold and serve:</span> As the
+                omelette continues to cook, carefully lift one edge and fold it
+                over the fillings. Let it cook for another minute, then slide it
+                onto a plate.
+              </li>
+              <li class="recipe__ordered-item">
+                <span class="recipe__step-title">Enjoy:</span> Serve hot, with
+                additional salt and pepper if needed.
+              </li>
+            </ol>
+          </section>
+
+          <section class="recipe__section recipe__section--nutrition">
+            <h2 class="recipe__section-title">Nutrition</h2>
+            <p class="recipe__nutrition-note">
+              The table below shows nutritional values per serving without the
+              additional fillings.
+            </p>
+
+            <table class="nutrition-table">
+              <tbody class="nutrition-table__body">
+                <tr class="nutrition-table__row">
+                  <td class="nutrition-table__label">Calories</td>
+                  <td class="nutrition-table__value">277kcal</td>
+                </tr>
+                <tr class="nutrition-table__row">
+                  <td class="nutrition-table__label">Carbs</td>
+                  <td class="nutrition-table__value">0g</td>
+                </tr>
+                <tr class="nutrition-table__row">
+                  <td class="nutrition-table__label">Protein</td>
+                  <td class="nutrition-table__value">20g</td>
+                </tr>
+                <tr class="nutrition-table__row">
+                  <td class="nutrition-table__label">Fat</td>
+                  <td class="nutrition-table__value">22g</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a
+        href="https://www.frontendmentor.io?ref=challenge"
+        class="attribution__link"
+        >Frontend Mentor</a
+      >. Coded by <a href="#" class="attribution__link">Vincent Ochieng</a>.
+    </footer>
+  </body>
+</html>
