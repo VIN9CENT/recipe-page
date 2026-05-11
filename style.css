@@ -9,42 +9,22 @@
   padding: 0;
 }
 
-/* Root Styles */
-:root {
-  /* Colors */
-  --color-white: hsl(0, 0%, 100%);
-  --color-stone-100: hsl(30, 54%, 90%);
-  --color-stone-150: hsl(30, 18%, 87%);
-  --color-stone-600: hsl(30, 10%, 34%);
-  --color-stone-900: hsl(24, 5%, 18%);
-  --color-brown-800: hsl(14, 45%, 36%);
-  --color-rose-800: hsl(332, 51%, 32%);
-  --color-rose-50: hsl(330, 100%, 98%);
-  
-  /* Typography */
-  --font-primary: 'Outfit', sans-serif;
-}
-
-/* Base Styles */
 body {
-  font-family: var(--font-primary);
+  font-family: "Outfit", sans-serif;
   font-size: 1rem;
   line-height: 1.5;
-  color: var(--color-stone-600);
-  background-color: var(--color-stone-100);
+  color: hsl(30, 10%, 34%);
+  background-color: hsl(30, 54%, 90%);
   min-height: 100vh;
 }
 
-/* Page Layout */
 .page {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: clamp(0rem, 8vw, 7.75rem) 0;
-  
+  padding: clamp(0.5rem, 8vw, 7.75rem) 0;
 }
 
-/* Recipe Card */
 .recipe {
   width: 100%;
   max-width: min(100%, 600px);
@@ -52,7 +32,7 @@ body {
 }
 
 .recipe__card {
-  background-color: var(--color-white);
+  background-color: hsl(0, 0%, 100%);
   border-radius: clamp(0rem, 3vw, 1.5rem);
   overflow: hidden;
 }
@@ -69,28 +49,26 @@ body {
   padding: clamp(2rem, 5vw, 2.5rem);
 }
 
-/* Recipe Header */
 .recipe__header {
   margin-bottom: clamp(1.5rem, 4vw, 2rem);
 }
 
 .recipe__title {
-  font-family: var(--font-primary);
   font-size: clamp(2.25rem, 5vw, 2.5rem);
   font-weight: 400;
-  color: var(--color-stone-900);
+  color: hsl(24, 5%, 18%);
   line-height: 1;
   margin-bottom: clamp(1rem, 3vw, 1.5rem);
 }
 
 .recipe__description {
-  color: var(--color-stone-600);
+  color: hsl(30, 10%, 34%);
   line-height: 1.5;
 }
 
 /* Preparation Time Section */
 .prep-time {
-  background-color: var(--color-rose-50);
+  background-color: hsl(330, 100%, 98%);
   padding: clamp(1.25rem, 3vw, 1.75rem);
   border-radius: 0.75rem;
   margin-bottom: clamp(1.5rem, 4vw, 2rem);
@@ -99,7 +77,7 @@ body {
 .prep-time__title {
   font-size: clamp(1.125rem, 3vw, 1.25rem);
   font-weight: 600;
-  color: var(--color-rose-800);
+  color: hsl(332, 51%, 32%);
   margin-bottom: 0.75rem;
 }
 
@@ -119,22 +97,22 @@ body {
 }
 
 .prep-time__item::before {
-  content: '•';
+  content: "•";
   position: absolute;
   left: 0;
-  color: var(--color-rose-800);
+  color: hsl(332, 51%, 32%);
   font-weight: 700;
 }
 
 .prep-time__label {
   font-weight: 700;
-  color: var(--color-stone-600);
+  color: hsl(30, 10%, 34%);
 }
 
 /* Recipe Sections */
 .recipe__section {
   padding-block: clamp(1.5rem, 4vw, 2rem);
-  border-bottom: 0.0625rem solid var(--color-stone-150);
+  border-bottom: 0.0625rem solid hsl(30, 18%, 87%);
 }
 
 .recipe__section--nutrition {
@@ -142,10 +120,9 @@ body {
 }
 
 .recipe__section-title {
-  font-family: var(--font-primary);
   font-size: clamp(1.75rem, 4vw, 2rem);
   font-weight: 400;
-  color: var(--color-brown-800);
+  color: vhsl(14, 45%, 36%);
   margin-bottom: clamp(1rem, 3vw, 1.5rem);
 }
 
@@ -166,10 +143,10 @@ body {
 }
 
 .recipe__list-item::before {
-  content: '•';
+  content: "•";
   position: absolute;
   left: 0;
-  color: var(--color-brown-800);
+  color: hsl(14, 45%, 36%);
   font-weight: 700;
 }
 
@@ -195,18 +172,18 @@ body {
   content: counter(step-counter) ".";
   position: absolute;
   left: 0;
-  color: var(--color-brown-800);
+  color: hsl(14, 45%, 36%);
   font-weight: 700;
 }
 
 .recipe__step-title {
   font-weight: 700;
-  color: var(--color-stone-600);
+  color: hsl(30, 10%, 34%);
 }
 
 /* Nutrition Section */
 .recipe__nutrition-note {
-  color: var(--color-stone-600);
+  color: hsl(30, 10%, 34%);
   margin-bottom: 1.5rem;
 }
 
@@ -217,7 +194,7 @@ body {
 }
 
 .nutrition-table__row {
-  border-bottom: 0.0625rem solid var(--color-stone-150);
+  border-bottom: 0.0625rem solid hsl(30, 18%, 87%);
 }
 
 .nutrition-table__row:last-child {
@@ -226,12 +203,12 @@ body {
 
 .nutrition-table__label {
   padding: 0.75rem 0 0.75rem 2rem;
-  color: var(--color-stone-600);
+  color: hsl(30, 10%, 34%);
 }
 
 .nutrition-table__value {
   padding: 0.75rem 0;
-  color: var(--color-brown-800);
+  color: hsl(14, 45%, 36%);
   font-weight: 700;
 }
 
@@ -239,13 +216,13 @@ body {
 .attribution {
   font-size: clamp(0.625rem, 1.5vw, 0.6875rem);
   text-align: center;
-  color: var(--color-stone-600);
+  color: hsl(30, 10%, 34%);
   margin-top: 2rem;
   padding: 1rem;
 }
 
 .attribution__link {
-  color: var(--color-brown-800);
+  color: hsl(14, 45%, 36%);
   text-decoration: none;
   font-weight: 600;
   transition: color 0.3s ease;
@@ -253,6 +230,6 @@ body {
 
 .attribution__link:hover,
 .attribution__link:focus {
-  color: var(--color-rose-800);
+  color: hsl(332, 51%, 32%);
   text-decoration: underline;
 }
