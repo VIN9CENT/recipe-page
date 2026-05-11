@@ -36,13 +36,15 @@ body {
   border-radius: clamp(0rem, 3vw, 1.5rem);
   overflow: hidden;
 }
+.recipe__image-container {
+  padding: clamp(0rem, 3vw, 2.5rem) clamp(0rem, 3vw, 2.5rem) 0;
+}
 
 .recipe__image {
   width: 100%;
   height: auto;
   display: block;
-  padding: clamp(0rem, 3vw, 2.5rem) clamp(0rem, 3vw, 2.5rem) 0;
-  border-radius: clamp(0rem, 3vw, 1.5rem);
+  border-radius: clamp(0rem, 2vw, 0.75rem);
 }
 
 .recipe__content {
